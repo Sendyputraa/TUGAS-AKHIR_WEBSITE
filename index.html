@@ -1,12 +1,18 @@
+
 <!DOCTYPE html>
+<html lang="id">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Jelajah Nusantara</title>
+
     <link rel="stylesheet" href="./css style/stile katalogpariwisata.css">
-    <style> 
-        
-         /* ===== RESET & DASAR ===== */
+
+    <style>
+
+        /* ===== RESET & DASAR ===== */
         * {
             text-decoration: none;
             margin: 0;
@@ -147,7 +153,7 @@
             box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
         }
 
-        /* ===== PILIHAN WISATA ===== */
+        /* ===== PILIHAN PRODUK ===== */
         .pilihan-menu {
             margin-top: 20px;
             padding-bottom: 60px;
@@ -175,16 +181,17 @@
             margin-bottom: 40px;
         }
 
+        /* ===== DAFTAR MENU 4 KOLOM ===== */
         .daftar-menu {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
             padding: 0 20px;
         }
 
         .card-menu {
             background-color: #f2e5ce;
-            padding: 20px;
+            padding: 15px;
             text-align: center;
             box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
             transition: 0.3s;
@@ -205,7 +212,7 @@
         }
 
         .card-menu h3 {
-            font-size: 22px;
+            font-size: 20px;
             font-family: Georgia, serif;
             color: #302517;
             margin-bottom: 12px;
@@ -213,16 +220,10 @@
 
         .card-menu p {
             font-family: 'Times New Roman', serif;
-            font-size: 15px;
+            font-size: 14px;
             line-height: 21px;
             color: #443626;
             text-align: center;
-        }
-
-        .lokasi {
-            color: #76552b;
-            font-weight: bold;
-            margin-bottom: 10px;
         }
 
         .harga {
@@ -299,7 +300,7 @@
             margin-top: 30px;
         }
 
-        /* ===== RESPONSIVE TABLET & HP ===== */
+        /* ===== RESPONSIVE TABLET ===== */
         @media screen and (max-width: 768px) {
 
             .nav-inner {
@@ -361,6 +362,7 @@
             }
         }
 
+        /* ===== RESPONSIVE HP ===== */
         @media screen and (max-width: 450px) {
 
             .daftar-menu {
@@ -379,10 +381,9 @@
                 font-size: 15px;
             }
         }
-        
+
     </style>
 </head>
-
 
 <body>
 
@@ -416,15 +417,14 @@
                 <h2>Jelajahi Keindahan Gunung Nusantara</h2>
 
                 <p class="deskripsi">
-                    Indonesia memiliki banyak gunung yang begitu indah maka kita harus bangga dengan Nusantara.
+                    Indonesia memiliki banyak gunung yang begitu indah
+                    maka kita harus bangga dengan Nusantara.
                 </p>
 
                 <p class="deskripsi">
-                    Dari megahnya Gunung semeru hingga keindahan
-                    Gunung bromo, setiap gunung memiliki 
-                    nilai dan ke indahan sendiri.
-                    yang patut kita
-                    kenali serta lestarikan.
+                    Dari megahnya Gunung Semeru hingga keindahan
+                    Gunung Bromo, setiap gunung memiliki nilai dan
+                    keindahan sendiri yang patut kita kenali serta lestarikan.
                 </p>
 
                 <a href="#wisata" class="reservasi">
@@ -435,57 +435,78 @@
 
             <img src="bgrond.PNG"
                  class="gambar"
-                 alt="Candi Borobudur">
+                 alt="Pemandangan Gunung">
 
         </section>
 
     </div>
 
-    <!-- ===== PILIHAN WISATA ===== -->
+    <!-- ===== PILIHAN PRODUK ===== -->
     <div class="wrapper pilihan-menu" id="wisata">
 
         <hr class="garis">
 
         <h2>TEMUKAN PRODUK MENDAKI ANDA</h2>
 
+        <p class="subjudul">
+            Temukan perlengkapan mendaki terbaik untuk petualanganmu.
+        </p>
 
         <div class="daftar-menu">
 
+            <!-- PRODUK 1 -->
             <div class="card-menu">
-                
-                   <img src="topi_outdor.jpg"
-                     alt="TOPI OUTDOR">
 
-                <h3>TOPI OUTDOR</h3>
+                <img src="topi_outdor.jpg"
+                     alt="Topi Outdoor">
+
+                <h3>TOPI OUTDOOR</h3>
 
                 <p class="harga">
                     Harga: Rp50.000 - Rp75.000
                 </p>
-                  <img src="jacket_outdor.jpg"
-                     alt="JACKET OUTDOR">
 
-                <h3>JACKET OUTDOR</h3>
+            </div>
+
+            <!-- PRODUK 2 -->
+            <div class="card-menu">
+
+                <img src="jacket_outdor.jpg"
+                     alt="Jacket Outdoor">
+
+                <h3>JACKET OUTDOOR</h3>
 
                 <p class="harga">
                     Harga: Rp300.000 - Rp400.000
-                </p> 
-                  <img src="celana_outdor.jpg"
-                     alt="CELANA OUTDOR">
+                </p>
 
-                <h3>CELANA OUTDOR</h3>
+            </div>
+
+            <!-- PRODUK 3 -->
+            <div class="card-menu">
+
+                <img src="celana_outdor.jpg"
+                     alt="Celana Outdoor">
+
+                <h3>CELANA OUTDOOR</h3>
 
                 <p class="harga">
                     Harga: Rp120.000 - Rp175.000
                 </p>
-                  <img src="sepatu_outdor.jpg"
-                     alt="SEPATU OUTDOR">
 
-                <h3>SEPATU OUTDOR</h3>
+            </div>
+
+            <!-- PRODUK 4 -->
+            <div class="card-menu">
+
+                <img src="sepatu_outdor.jpg"
+                     alt="Sepatu Outdoor">
+
+                <h3>SEPATU OUTDOOR</h3>
 
                 <p class="harga">
-                    Harga: Rp5000.000 - Rp1750.000
+                    Harga: Rp500.000 - Rp1.750.000
                 </p>
-            </div>
 
             </div>
 
@@ -498,7 +519,7 @@
 
         <hr class="garis">
 
-        <h2>suport brand lokal nusantar</h2>
+        <h2>SUPPORT BRAND LOKAL NUSANTARA</h2>
 
         <p class="subjudul">
             Mengenal brand lokal untuk menjaga warisan budaya
@@ -519,7 +540,7 @@
                     <h3>Contact Us</h3>
 
                     <p>Indonesia</p>
-                    <>WA: 083830492946</>
+                    <p>WA: 083830492946</p>
 
                 </div>
 
@@ -566,7 +587,7 @@
             <div class="copyright">
 
                 &copy; 2026 All Rights Reserved
-                By Jelajah pegunungan
+                By Jelajah Pegunungan
 
             </div>
 
@@ -575,6 +596,4 @@
     </footer>
 
 </body>
-
 </html>
-```
